@@ -16,6 +16,9 @@ Active chinese:
 https://www.youtube.com/channel/UC7p25TOWL50s3_hPV6P1pSg
 
 https://ninchanese.com/
+
+ * https://chinese-mission.vercel.app/ - Chinese Mission - Task-based Mandarin conversation practice for ordering food, taking taxis, and asking for directions. Offers a free starting option.
+
 https://www.youtube.com/user/MandarinHQ/playlists
 
 Lessons with audio:
