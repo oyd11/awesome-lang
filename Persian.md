@@ -11,3 +11,5 @@ Farsi Tutor Reza Nazari - youtube channel and blog by Reza Nazari - author of ma
 ## Apps
 
 https://learn-persian.pages.dev/ - Learn Farsi: Real Persian - freemium iPhone and Android app for spoken-first Persian lessons with romanisation, Persian script, audio, quizzes, handwriting practice, and cultural notes.
+
+https://learnfinglish.com/ - Finglish - spoken Persian course in English letters with native audio on every word; Module 1 free with no signup, then paid. Free web tools: English to Farsi translator with pronunciation, Finglish to Persian script converter, Persian text to speech, audio phrasebook.
