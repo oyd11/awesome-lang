@@ -37,6 +37,9 @@ www.aozora.gr.jp
 
 www.japanese.io
 
+https://jlptread.com/articles
+JLPT N5–N1 graded Japanese stories with furigana, audio narration, click-to-lookup dictionary, and free kanji/kana/furigana tools
+
 ## Applications
 www.play.google.com/store/apps/details?id=com.bunpoapp
 Bunpo is a Japanese grammar study app
