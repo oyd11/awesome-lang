@@ -30,3 +30,6 @@ https://www.wagros.com.pl/n-rozmawiaj1.html
 https://www.wagros.com.pl/n-rozmawiaj2.html
 
 
+## Apps
+
+https://kamo.school/en/ - Kamo - freemium iPhone and Android app with an A1–C1 Polish course for Ukrainian speakers: grammar notes in Ukrainian, illustrated vocabulary with audio, spaced repetition and short story lessons.
