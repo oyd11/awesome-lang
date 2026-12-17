@@ -14,4 +14,5 @@ https://eu.lisaanmasry.org/grammar/introduction.html - Egyptian Arabic Grammar
 * Tuta-Tuta - online children books, by Riham Shendy:
   * https://www.instagram.com/tutatuta.childrenbooksinarabic/ : https://www.tuta-tuta.com/ : https://www.youtube.com/@tuta-tutadotcom4170 : https://soundcloud.com/riham-shendy/sets/children-stories-in-egyptian-arabic
 
-
+## Apps
+ * https://belmasri.com/ - Bel Masri: Egyptian Arabic (Cairo) course app for iPhone and Android, with audio on every word. Free to try, then a paid plan. The grammar pages on the website are free.
