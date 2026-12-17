@@ -75,3 +75,5 @@ and view the conversation in Video https://www.youtube.com/watch?v=Zj2-me7tuVU..
  * https://lingualism.com : see also in [MultiLang.md](MultiLang.md) : Lingualism has specific graded readers for Shaami sub-dialect (Jordan, Syrian, Palestinian, Lebanese), containing free-audio-recordings (after free account registration), and paid downloadable PDF books. There's also other useful titles.
   * https://lingualism.com/product-category/arabic/levantine-arabic/levantine-arabic-readers/
 
+## Apps
+ * https://tfaddalu.com/ - Tfaddalu: Palestinian Arabic course app for iPhone and Android, with audio, Arabic script and Latin letters. First lesson free, then a subscription. The dictionary on the website is free.

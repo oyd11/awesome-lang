@@ -24,6 +24,8 @@ http://uuno.tamk.fi - uuno / uuno2 - flash based games, introducing Finnish with
  * Easy Finnish - youtube guide:
 https://www.youtube.com/playlist?list=PLUCgSYHrzBhmo_P0WUplVsPBL9NhwERWd
 
+ * https://suomeks.com/ - Suomeks: spoken Finnish course app for iPhone and Android, with the written form under every line. Free to start, then a subscription. The guides on the website are free.
+
 ---
 Audio-Courses: (paid)
  * Pimsleur Finnish
