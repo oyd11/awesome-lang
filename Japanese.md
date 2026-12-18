@@ -59,3 +59,6 @@ Online onomatopoeia encyclopedia aims to teach Japanese onomatopoeia using illus
 
 www.kai.kanjiapi.dev
 kanjikai is a rabbit-hole kanji dictionary: every kanji and every reading is clickable
+
+https://www.prefecturestea.com/japanese-tea-label-decoder
+Interactive 85-term Japanese kanji decoder for reading real tea tins and bottles (origin prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era date stamps), paired with a free daily 5-tin kanji quiz and open-source Anki deck.
