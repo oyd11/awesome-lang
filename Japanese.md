@@ -41,6 +41,9 @@ www.japanese.io
 www.play.google.com/store/apps/details?id=com.bunpoapp
 Bunpo is a Japanese grammar study app
 
+https://lingo-arena.com
+Lingo Arena is a web and mobile app for practicing Japanese (JLPT N5–N1) vocabulary, grammar, listening, speaking, reading, and writing with AI-assisted real-time conversation correction.
+
 ## Dictionaries
 ### Web
 
