@@ -15,6 +15,7 @@ https://github.com/sindresorhus/awesome/
 * [https://www.jw.org] - The bible - in many languages, parallel interlaced text on mobile app
 * [https://www.jw.org/en/publications/videos/#categories/AllVideos] and bible related videos in many languages
 * [EuroRomCom Data](https://github.com/kirkins/euroromcom) - JSON formatted Pan-Romance word lists & learning activities.
+* [Beeblio](https://beebl.io/) - Reader for language learners; generates stories, dialogues and articles from words you know (frequency-based), with spaced repetition for saved words. Supports Spanish, French, Japanese, German, Italian, Korean, Chinese, Portuguese, Russian, Dutch, Polish, Turkish, Greek and English. Web, iOS and Android.
 
 
 
